@@ -8,6 +8,5 @@ A web application to organize employee shift schedules and track leave entries i
 - Handles empty views, missing/invalid inputs, and clean spacing across screen sizes.
 
 ## Tech Stack
-- Python, SQL
-​- HTML, CSS, JavaScript
-​- React.js, Node.js, SQL
+​- HTML, CSS, JavaScript, Python
+​
